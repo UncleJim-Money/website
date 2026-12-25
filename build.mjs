@@ -1,7 +1,6 @@
-import { BASE } from './config.mjs';   
-
 #!/usr/bin/env node
 // Dependency-free static site builder: node site/build.mjs
+import { BASE } from './config.mjs';   
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
