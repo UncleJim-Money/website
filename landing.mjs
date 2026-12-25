@@ -67,7 +67,7 @@ export function renderLanding() {
 <html lang="en-AU">
 ${head({ title: 'Uncle Jim Money — Bitcoin that behaves like money', desc: 'A Lightning wallet that feels like a neobank: instant payments, round-up stacking and shared wallets, run on an open self-hosted node.', url: '/' })}
 <body data-landing>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="${BASE}#main">Skip to content</a>
 ${navBar({ anchors: true })}
 <main id="main">
 
@@ -79,8 +79,8 @@ ${navBar({ anchors: true })}
       <h1>Money that moves at the <em>speed of lightning.</em></h1>
       <p class="lede">Pay anyone, anywhere, right now. Save in sats without thinking about it. Split the bill with your people — no spreadsheet, no waiting for a business day.</p>
       <div class="ln-hero__cta">
-        <a class="btn" href="/download/">Get the app ${icon('bolt')}</a>
-        <a class="linkarrow" href="#demo">See it in action <span class="ar">→</span></a>
+        <a class="btn" href="${BASE}/download/">Get the app ${icon('bolt')}</a>
+        <a class="linkarrow" href="${BASE}#demo">See it in action <span class="ar">→</span></a>
       </div>
       <ul class="ln-trust">
         <li>${icon('code')} Open source</li>
@@ -114,7 +114,7 @@ ${marquee}
         <li>${icon('shield')} Private by default, encrypted end to end</li>
         <li>${icon('users')} Invite the household with one link</li>
       </ul>
-      <a class="linkarrow" href="/share/">Set up your people <span class="ar">→</span></a>
+      <a class="linkarrow" href="${BASE}/share/">Set up your people <span class="ar">→</span></a>
     </div>
     <div class="split__art">${connectionCard}</div>
   </div>
@@ -143,7 +143,7 @@ ${marquee}
       <p class="eyebrow">Stack</p>
       <h2>Round up. Buy sats. Forget about it.</h2>
       <p>Every payment rounds to the nearest dollar and the difference buys bitcoin. Or set a standing order — every Monday, every payday. You watch the jar fill while you get on with your life.</p>
-      <a class="linkarrow" href="/stack/">How stacking works <span class="ar">→</span></a>
+      <a class="linkarrow" href="${BASE}/stack/">How stacking works <span class="ar">→</span></a>
     </div>
     <div class="split__art reveal">
       <div class="ln-jar">
@@ -170,7 +170,7 @@ ${marquee}
         <label class="ln-field"><span>People</span><input type="range" id="sc-n" min="2" max="10" step="1" value="4"></label>
         <p class="ln-splitcalc__out">Each pays <strong id="sc-out">A$ 30.00</strong> <span id="sc-meta">4 ways · settles in one tap</span></p>
       </div>
-      <a class="linkarrow" href="/share/">Set up a group <span class="ar">→</span></a>
+      <a class="linkarrow" href="${BASE}/share/">Set up a group <span class="ar">→</span></a>
     </div>
     <div class="split__art reveal">
       <figure class="ln-photo"><img src="${BASE}/assets/img/friends.jpg" alt="Friends with arms around each other at sunset"></figure>
@@ -184,7 +184,7 @@ ${marquee}
       <p class="eyebrow">Travel</p>
       <h2>Spend overseas like a local.</h2>
       <p>No foreign transaction fee to hide, because there is no currency-conversion theatre to perform. The fee in Lisbon is the fee in Launceston, and it needs a few kilobytes and a phone signal.</p>
-      <a class="linkarrow" href="/travel/">Travelling with Uncle Jim <span class="ar">→</span></a>
+      <a class="linkarrow" href="${BASE}/travel/">Travelling with Uncle Jim <span class="ar">→</span></a>
     </div>
     <div class="split__art reveal">
       <figure class="ln-photo ln-photo--tall">
@@ -198,9 +198,9 @@ ${marquee}
 <section class="section reveal">
   <div class="ln-sectionhead"><p class="eyebrow">Proof, not promises</p><h2>Built in the open.</h2><p class="lede">No black box. The whole service is public code you can read, audit, or run yourself — and a person, not a ticket queue, when you need one.</p></div>
   <div class="grid grid--3">
-    <article class="card ln-proof">${icon('code', 'ic--coral')}<h3>Open source</h3><p>Every line we run is published, including our changes. Trust it because you can check it, not because we say so.</p><a class="linkarrow" href="/terms/#source">Read the terms <span class="ar">→</span></a></article>
-    <article class="card ln-proof">${icon('shield', 'ic--gold')}<h3>Run it yourself</h3><p>Prefer to hold your own keys? Host your own node and point the same app at it. Nothing locks you in.</p><a class="linkarrow" href="/download/">See how <span class="ar">→</span></a></article>
-    <article class="card ln-proof">${icon('users', 'ic--teal')}<h3>A human answers</h3><p>Support is a product surface here. When something looks wrong, you reach a person who can actually fix it.</p><a class="linkarrow" href="/support/">Meet support <span class="ar">→</span></a></article>
+    <article class="card ln-proof">${icon('code', 'ic--coral')}<h3>Open source</h3><p>Every line we run is published, including our changes. Trust it because you can check it, not because we say so.</p><a class="linkarrow" href="${BASE}/terms/#source">Read the terms <span class="ar">→</span></a></article>
+    <article class="card ln-proof">${icon('shield', 'ic--gold')}<h3>Run it yourself</h3><p>Prefer to hold your own keys? Host your own node and point the same app at it. Nothing locks you in.</p><a class="linkarrow" href="${BASE}/download/">See how <span class="ar">→</span></a></article>
+    <article class="card ln-proof">${icon('users', 'ic--teal')}<h3>A human answers</h3><p>Support is a product surface here. When something looks wrong, you reach a person who can actually fix it.</p><a class="linkarrow" href="${BASE}/support/">Meet support <span class="ar">→</span></a></article>
   </div>
 </section>
 
@@ -210,7 +210,7 @@ ${marquee}
       <p class="eyebrow">Stay informed</p>
       <h2>Always know where it landed.</h2>
       <p>A receipt the second a payment settles, a nudge when a round-up buys, an alert when a jar hits its goal. Notifications are a product surface here, not an afterthought — and a human is one tap away when something looks wrong.</p>
-      <a class="btn btn--ghost" href="/support/">Meet support</a>
+      <a class="btn btn--ghost" href="${BASE}/support/">Meet support</a>
     </div>
     <div class="split__art reveal">
       <figure class="ln-photo"><img src="${BASE}/assets/img/phone.jpg" alt="A phone in hand beside a coffee">
@@ -245,9 +245,9 @@ ${marquee}
   <p>One wallet for the household, one tap to send, and an Uncle who answers.</p>
   <div class="ln-stores">
     <a class="btn" href="https://${site.app}" rel="noopener">${ic.bolt} Open the web app</a>
-    <a class="btn btn--ink" href="/download/">Android &amp; iOS</a>
+    <a class="btn btn--ink" href="${BASE}/download/">Android &amp; iOS</a>
   </div>
-  <p class="ln-stores__note">Web app live now · mobile builds in signing · <a href="/download/">all download options</a></p>
+  <p class="ln-stores__note">Web app live now · mobile builds in signing · <a href="${BASE}/download/">all download options</a></p>
 </section>
 
 </main>
