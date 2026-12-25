@@ -126,7 +126,7 @@ ${marquee}
       <p class="eyebrow">Pay</p>
       <h2>Tap. Done.</h2>
       <p>Scan a Lightning QR and the money is there before you put your phone down. Payments ride payment channels, so small amounts confirm in under a second — and every receipt shows the fee, the time and who it went to.</p>
-      <a class="linkarrow" href="/pay/">How paying works <span class="ar">→</span></a>
+      <a class="linkarrow" href="${BASE}/pay/">How paying works <span class="ar">→</span></a>
     </div>
     <div class="split__art reveal">
       <figure class="ln-photo">
@@ -234,9 +234,9 @@ ${marquee}
 <section class="section reveal">
   <div class="ln-sectionhead"><p class="eyebrow">Guides</p><h2>Start with the thing you came for.</h2></div>
   <div class="grid grid--3 ln-guides">
-    <a class="ln-guide" href="/pay/"><img src="${BASE}/assets/img/pay.jpg" alt=""><div><h3>Pay anyone</h3><p>Scan, tap, send. Receipts you can read.</p></div></a>
-    <a class="ln-guide" href="/share/"><img src="${BASE}/assets/img/dinner.jpg" alt=""><div><h3>Split with your people</h3><p>Household wallets, pots and settle-ups.</p></div></a>
-    <a class="ln-guide" href="/travel/"><img src="${BASE}/assets/img/travel.jpg" alt=""><div><h3>Take it overseas</h3><p>Same fee everywhere, no card blocks.</p></div></a>
+    <a class="ln-guide" href="${BASE}/pay/"><img src="${BASE}/assets/img/pay.jpg" alt=""><div><h3>Pay anyone</h3><p>Scan, tap, send. Receipts you can read.</p></div></a>
+    <a class="ln-guide" href="${BASE}/share/"><img src="${BASE}/assets/img/dinner.jpg" alt=""><div><h3>Split with your people</h3><p>Household wallets, pots and settle-ups.</p></div></a>
+    <a class="ln-guide" href="${BASE}/travel/"><img src="${BASE}/assets/img/travel.jpg" alt=""><div><h3>Take it overseas</h3><p>Same fee everywhere, no card blocks.</p></div></a>
   </div>
 </section>
 
