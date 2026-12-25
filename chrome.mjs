@@ -1,4 +1,4 @@
-import { BASE } from './config.mjs';
+import { BASE } from './config.mjs';   
 // Shared chrome for the dark neobank site: head, fixed nav, drawer, footer, base scripts.
 import { site, nav, footer } from './content.mjs';
 
@@ -20,8 +20,8 @@ export function head({ title, desc, url }) {
 <link rel="icon" href="${BASE}/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${BASE}/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${BASE}/assets/apple-touch-icon-180.png">
-<link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/styles.css">
+<link rel="manifest" href="${BASE}/site.webmanifest">
+<link rel="stylesheet" href="${BASE}/styles.css">
 </head>`;
 }
 
