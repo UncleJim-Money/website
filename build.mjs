@@ -1,3 +1,5 @@
+import { BASE } from './config.mjs';   
+
 #!/usr/bin/env node
 // Dependency-free static site builder: node site/build.mjs
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs';
@@ -12,7 +14,7 @@ const dist = join(here, 'dist');
 
 // Original geometric art — no external requests, no borrowed artwork.
 const art = {
-  character: '<img class="art art--char" src="/assets/mark-chip.svg" alt="Uncle Jim mark" width="512" height="512">',
+  character: '<img class="art art--char" src="${BASE}/assets/mark-chip.svg" alt="Uncle Jim mark" width="512" height="512">',
   stack: `<svg class="art" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Stacked coins">
     <rect width="320" height="240" rx="24" fill="var(--coral)"/>
     <g fill="var(--gold)" stroke="#141414" stroke-width="6">
@@ -34,7 +36,7 @@ const art = {
 
 const cta = ([href, label]) => `<a class="btn" href="${esc(href)}">${esc(label)}</a>`;
 const heroArt = (b) => b.photo
-  ? `<figure class="ln-photo"><img src="/assets/img/${esc(b.photo)}.jpg" alt=""></figure>`
+  ? `<figure class="ln-photo"><img src="${BASE}/assets/img/${esc(b.photo)}.jpg" alt=""></figure>`
   : (art[b.art] || art.character);
 
 const block = {
@@ -133,9 +135,9 @@ writeFileSync(join(dist, 'site.webmanifest'), JSON.stringify({
   name: site.name, short_name: 'Uncle Jim', start_url: '/', display: 'standalone',
   background_color: '#0a0a0f', theme_color: '#0a0a0f',
   icons: [
-    { src: '/assets/favicon-32.png', sizes: '32x32', type: 'image/png' },
-    { src: '/assets/web-app-manifest-192.png', sizes: '192x192', type: 'image/png' },
-    { src: '/assets/web-app-manifest-512.png', sizes: '512x512', type: 'image/png' },
+    { src: '${BASE}/assets/favicon-32.png', sizes: '32x32', type: 'image/png' },
+    { src: '${BASE}/assets/web-app-manifest-192.png', sizes: '192x192', type: 'image/png' },
+    { src: '${BASE}/assets/web-app-manifest-512.png', sizes: '512x512', type: 'image/png' },
   ],
 }, null, 1));
 
