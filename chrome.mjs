@@ -1,3 +1,4 @@
+import { BASE } from './config.mjs';
 // Shared chrome for the dark neobank site: head, fixed nav, drawer, footer, base scripts.
 import { site, nav, footer } from './content.mjs';
 
