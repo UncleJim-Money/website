@@ -27,7 +27,7 @@ const phone = `
     <div class="phone__screen">
       <div class="ph-status"><span id="ph-time">9:41</span><span class="ph-sig">●●● ⌁ ▮</span></div>
       <div class="ph-head">
-        <img src="/assets/mark-chip.svg" alt="" width="34" height="34">
+        <img src="${BASE}/assets/mark-chip.svg" alt="" width="34" height="34">
         <div><p class="ph-hi">G'day</p><p class="ph-name">Jim's wallet</p></div>
         <span class="ph-bell">${ic.bell}</span>
       </div>
@@ -54,7 +54,7 @@ const phone = `
 const connectionCard = `
 <div class="ln-card3d reveal" id="card3d">
   <div class="ln-card3d__in">
-    <div class="ln-card3d__top"><img src="/assets/mark-chip.svg" alt="" width="44" height="44"><span class="ln-card3d__net">${ic.bolt} Lightning</span></div>
+    <div class="ln-card3d__top"><img src="${BASE}/assets/mark-chip.svg" alt="" width="44" height="44"><span class="ln-card3d__net">${ic.bolt} Lightning</span></div>
     <p class="ln-card3d__addr">jim@unclejim.money</p>
     <div class="ln-card3d__bot"><span class="mono">Uncle Jim Money · invite</span><span class="ln-card3d__chip">${ic.bolt}</span></div>
   </div>
@@ -129,7 +129,7 @@ ${marquee}
     </div>
     <div class="split__art reveal">
       <figure class="ln-photo">
-        <img src="/assets/img/pay.jpg" alt="Paying with a phone at a cafe counter">
+        <img src="${BASE}/assets/img/pay.jpg" alt="Paying with a phone at a cafe counter">
         <figcaption class="ln-receipt"><span class="ln-receipt__dot"></span><div><strong>Coffee · Melbourne</strong><span>− 4,600 sats · settled 0.4s</span></div>${icon('bolt')}</figcaption>
       </figure>
     </div>
@@ -172,7 +172,7 @@ ${marquee}
       <a class="linkarrow" href="/share/">Set up a group <span class="ar">→</span></a>
     </div>
     <div class="split__art reveal">
-      <figure class="ln-photo"><img src="/assets/img/friends.jpg" alt="Friends with arms around each other at sunset"></figure>
+      <figure class="ln-photo"><img src="${BASE}/assets/img/friends.jpg" alt="Friends with arms around each other at sunset"></figure>
     </div>
   </div>
 </section>
@@ -187,7 +187,7 @@ ${marquee}
     </div>
     <div class="split__art reveal">
       <figure class="ln-photo ln-photo--tall">
-        <img src="/assets/img/travel.jpg" alt="Canal and buildings in Venice">
+        <img src="${BASE}/assets/img/travel.jpg" alt="Canal and buildings in Venice">
         <figcaption class="ln-board"><span class="ln-board__title">Network pulse <em>illustrative</em></span><ul id="pulse"></ul></figcaption>
       </figure>
     </div>
@@ -212,7 +212,7 @@ ${marquee}
       <a class="btn btn--ghost" href="/support/">Meet support</a>
     </div>
     <div class="split__art reveal">
-      <figure class="ln-photo"><img src="/assets/img/phone.jpg" alt="A phone in hand beside a coffee">
+      <figure class="ln-photo"><img src="${BASE}/assets/img/phone.jpg" alt="A phone in hand beside a coffee">
         <figcaption class="ln-notif">${ic.bell}<div><strong>Payment received</strong><span>+ 25,000 sats from Dan · just now</span></div></figcaption>
       </figure>
     </div>
@@ -233,9 +233,9 @@ ${marquee}
 <section class="section reveal">
   <div class="ln-sectionhead"><p class="eyebrow">Guides</p><h2>Start with the thing you came for.</h2></div>
   <div class="grid grid--3 ln-guides">
-    <a class="ln-guide" href="/pay/"><img src="/assets/img/pay.jpg" alt=""><div><h3>Pay anyone</h3><p>Scan, tap, send. Receipts you can read.</p></div></a>
-    <a class="ln-guide" href="/share/"><img src="/assets/img/dinner.jpg" alt=""><div><h3>Split with your people</h3><p>Household wallets, pots and settle-ups.</p></div></a>
-    <a class="ln-guide" href="/travel/"><img src="/assets/img/travel.jpg" alt=""><div><h3>Take it overseas</h3><p>Same fee everywhere, no card blocks.</p></div></a>
+    <a class="ln-guide" href="/pay/"><img src="${BASE}/assets/img/pay.jpg" alt=""><div><h3>Pay anyone</h3><p>Scan, tap, send. Receipts you can read.</p></div></a>
+    <a class="ln-guide" href="/share/"><img src="${BASE}/assets/img/dinner.jpg" alt=""><div><h3>Split with your people</h3><p>Household wallets, pots and settle-ups.</p></div></a>
+    <a class="ln-guide" href="/travel/"><img src="${BASE}/assets/img/travel.jpg" alt=""><div><h3>Take it overseas</h3><p>Same fee everywhere, no card blocks.</p></div></a>
   </div>
 </section>
 
