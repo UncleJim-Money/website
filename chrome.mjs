@@ -15,11 +15,11 @@ export function head({ title, desc, url }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://${site.domain}${url}">
-<meta property="og:image" content="https://${site.domain}/assets/og-image.png">
+<meta property="og:image" content="https://${site.domain}${BASE}/assets/og-image.png">
 <meta name="theme-color" content="#0a0a0f">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon-180.png">
+<link rel="icon" href="${BASE}/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${BASE}/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="${BASE}/assets/apple-touch-icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/styles.css">
 </head>`;
@@ -35,7 +35,7 @@ export function navBar({ active = '', anchors = false } = {}) {
   }).join('');
   return `<header class="nav" id="nav">
   <div class="nav__in">
-    <a class="nav__brand" href="/"><img src="/assets/mark-chip.svg" alt="" width="38" height="38"><span>${esc(site.name)}</span></a>
+    <a class="nav__brand" href="/"><img src="${BASE}/assets/mark-chip.svg" alt="" width="38" height="38"><span>${esc(site.name)}</span></a>
     <nav class="nav__links" aria-label="Main">${links}</nav>
     <div class="nav__cta">
       <a class="btn btn--ghost btn--sm" href="https://${site.app}" rel="noopener">Open wallet</a>
@@ -47,7 +47,7 @@ export function navBar({ active = '', anchors = false } = {}) {
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu">
   <div class="drawer__panel">
     <div class="drawer__head">
-      <a class="nav__brand" href="/"><img src="/assets/mark-chip.svg" alt="" width="34" height="34"><span>${esc(site.name)}</span></a>
+      <a class="nav__brand" href="/"><img src="${BASE}/assets/mark-chip.svg" alt="" width="34" height="34"><span>${esc(site.name)}</span></a>
       <button class="drawer__close" id="drawer-close" aria-label="Close menu">×</button>
     </div>
     ${nav.map((n) => `<a class="drawer__link" href="${esc(n.href)}">${esc(n.label)}</a>`).join('')}
@@ -62,7 +62,7 @@ export function siteFooter() {
   return `<footer class="foot">
   <div class="wrap foot__in">
     <div class="foot__blurb">
-      <p class="foot__brand"><img src="/assets/mark-chip.svg" alt="" width="34" height="34">${esc(site.name)}</p>
+      <p class="foot__brand"><img src="${BASE}/assets/mark-chip.svg" alt="" width="34" height="34">${esc(site.name)}</p>
       <p>${esc(footer.blurb)}</p>
     </div>
     ${footer.columns.map((c) => `<div><h4>${esc(c.title)}</h4><ul>${c.links.map(([l, h]) => `<li><a href="${esc(h)}">${esc(l)}</a></li>`).join('')}</ul></div>`).join('')}
