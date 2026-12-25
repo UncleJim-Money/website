@@ -1,4 +1,5 @@
 // Landing — dark neobank app template (Meltline-style structure), original Uncle Jim copy.
+import { BASE } from './config.mjs';   
 import { site } from './content.mjs';
 import { esc, head, navBar, siteFooter, baseScript } from './chrome.mjs';
 
