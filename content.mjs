@@ -10,11 +10,11 @@ export const site = {
 };
 
 export const nav = [
-  { href: '/stack/', label: 'Stack' },
-  { href: '/pay/', label: 'Pay' },
-  { href: '/share/', label: 'Share' },
-  { href: '/travel/', label: 'Travel' },
-  { href: '/pricing/', label: 'Pricing' },
+  { href: '${BASE}/stack/', label: 'Stack' },
+  { href: '${BASE}/pay/', label: 'Pay' },
+  { href: '${BASE}/share/', label: 'Share' },
+  { href: '${BASE}/travel/', label: 'Travel' },
+  { href: '${BASE}/pricing/', label: 'Pricing' },
 ];
 
 export const footer = {
